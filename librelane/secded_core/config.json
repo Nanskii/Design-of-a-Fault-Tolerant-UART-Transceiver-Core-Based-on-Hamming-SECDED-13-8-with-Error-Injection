@@ -1,0 +1,16 @@
+{
+  "DESIGN_NAME": "uart_secded_core",
+  "VERILOG_FILES": [
+    "dir::../../rtl/uart_rx.v",
+    "dir::../../rtl/uart_tx.v",
+    "dir::../../rtl/secded_encoder.v",
+    "dir::../../rtl/secded_decoder.v",
+    "dir::../../rtl/error_injector.v",
+    "dir::../../rtl/uart_secded_core.v"
+  ],
+  "CLOCK_PORT": "clk",
+  "CLOCK_PERIOD": 20.0,
+  "FP_SIZING": "relative",
+  "FP_CORE_UTIL": 45,
+  "PL_TARGET_DENSITY_PCT": 55
+}

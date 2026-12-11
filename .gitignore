@@ -1,0 +1,14 @@
+# Output sementara simulasi Icarus Verilog & GTKWave
+sim_*
+*.vcd
+*.vvp
+*.lxt2
+
+# Folder hasil run LibreLane (ukuran sangat besar)
+librelane/*/runs/
+runs/
+
+# File sampah sistem operasi & editor
+.DS_Store
+Thumbs.db
+*.swp
