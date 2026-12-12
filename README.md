@@ -34,8 +34,3 @@ vsim -c tb_uart_secded_core -do "run -all; quit"
 iverilog -o sim_secded rtl/secded_encoder.v rtl/secded_decoder.v tb/tb_secded.v && vvp sim_secded
 iverilog -o sim_all rtl/*.v tb/tb_uart_secded_core.v && vvp sim_all
 ```
-
-## Pembagian Tugas Kelompok
-- **Anggota 1:** `uart_rx.v`, `uart_tx.v`, `uart_bypass_core.v`, `tb_uart.v`
-- **Anggota 2:** `error_injector.v`, `uart_secded_core.v`, `tb_error_injector.v`
-- **Anggota 3 (Kinan Fatih Putratama):** `secded_encoder.v`, `secded_decoder.v`, `tb_secded.v`
